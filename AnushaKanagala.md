@@ -1,2 +1,2 @@
 # Week-01
-- I have explained what is page rank 
+- I have explained what is PageRank 
