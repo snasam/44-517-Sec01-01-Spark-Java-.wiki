@@ -10,3 +10,8 @@
 ***
 - Created SandeepRanked page.
 - Created SandeepVoting page.
+# Week 4
+***
+- Implemented JobOne.
+- Implemented JobTwo.
+- Added JobThree.
